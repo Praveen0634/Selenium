@@ -1,0 +1,8 @@
+#updated
+#Fri Sep 12 14:37:42 IST 2025
+browser=chrome
+password=abc@123
+subject=selenium
+timeouts=3000
+url=https\://www.facebook.com
+username=selenium
