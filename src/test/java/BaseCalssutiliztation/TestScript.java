@@ -9,8 +9,10 @@ public class TestScript extends BaseClass {
       public void create() {
     	  System.out.println("Test Created");
       }
+      //praveen
       @Test
       public void modify() {
     	  System.out.println("Test mofied");
       }
 }
+
